@@ -77,7 +77,11 @@
 			<artifactId>commons-math3</artifactId>
 			<version>3.6.1</version>
 		</dependency>
-
+		<dependency>
+			<groupId>edu.stanford.nlp</groupId>
+			<artifactId>stanford-corenlp</artifactId>
+			<version>4.5.9</version>
+		</dependency>
 		<!-- OpenCSV for reading CSV files -->
 		<dependency>
 			<groupId>com.opencsv</groupId>

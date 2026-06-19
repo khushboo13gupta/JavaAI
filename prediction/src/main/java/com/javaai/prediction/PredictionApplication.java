@@ -1,5 +1,6 @@
 package com.javaai.prediction;
 
+import com.javaai.prediction.sentiment.ProductReviewAnalyzer;
 import com.opencsv.CSVReader;
 import com.opencsv.exceptions.CsvException;
 import org.apache.commons.math3.stat.regression.SimpleRegression;
@@ -16,6 +17,11 @@ import java.util.List;
 public class PredictionApplication {
 
 	public static void main(String[] args) {
+		PredictionApplication.predictPurchases();
+		ProductReviewAnalyzer.analyzeSentiment();
+	}
+
+	private static void predictPurchases() {
 		try {
 			// 1. Load the dataset
 			List<String[]> data = loadCSV("static/customer_purchases.csv");
